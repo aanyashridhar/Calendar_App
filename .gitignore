@@ -1,0 +1,9 @@
+# Android Studio
+.idea/
+.gradle/
+build/
+local.properties
+
+# OS junk
+.DS_Store
+
